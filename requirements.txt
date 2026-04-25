@@ -1,0 +1,19 @@
+# ─────────────────────────────────────────────────────────
+# Grid07 AI Cognitive Loop — Dependencies
+# ─────────────────────────────────────────────────────────
+
+# Core AI / LLM Orchestration
+langchain-core>=0.2.0
+langgraph>=0.1.0
+
+# LLM Providers (use at least one)
+langchain-groq>=0.1.0          # Recommended: free-tier Groq (Llama 3)
+langchain-openai>=0.1.0        # Alternative: OpenAI GPT-3.5
+
+# Embeddings & Vector Store
+sentence-transformers>=2.7.0   # Local embeddings (no API key needed)
+faiss-cpu>=1.8.0               # In-memory vector store
+
+# Utilities
+python-dotenv>=1.0.0           # Load .env API keys
+numpy>=1.26.0                  # Vector math
